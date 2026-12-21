@@ -36,3 +36,8 @@
 本项目采用 [Apache License 2.0](./LICENSE) 开源。
 
 Copyright © 2026 整数科技（丽水）有限公司
+
+## 友情链接
+
+- [整数云](https://zhengshuyun.com/) — 专注人工智能产品与技术服务
+- [LINUX DO](https://linux.do/) — 新的理想型社区
